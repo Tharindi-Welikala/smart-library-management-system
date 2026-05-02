@@ -1,0 +1,28 @@
+# Compiled class files
+*.class
+
+# Build directories
+bin/
+out/
+build/
+target/
+
+# IDE config
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# JAR files
+*.jar
+
+# Log files
+*.log
+
+# Assessment files
+TEST_CASES.md
+*.pdf
+*.png
